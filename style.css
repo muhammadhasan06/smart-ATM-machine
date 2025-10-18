@@ -1,0 +1,205 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: linear-gradient(-45deg, #577B8D, #4b617ae3, #424e4b, #5C8374);
+    background-size: 400% 400%;
+    animation: gradientMove 15s ease infinite;
+}
+
+@keyframes gradientMove {
+    0% {
+        background-position: 0% 50%;
+    }
+
+    60% {
+        background-position: 100% 50%;
+    }
+
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+.container {
+    width: 100%;
+    max-width: 800px;
+    min-height: 400px;
+    background-color: #75757550;
+    /* border: 2px solid black; */
+    margin: 150px auto;
+    text-align: center;
+    border-radius: 10px;
+    padding: 30px;
+    animation: borderMove 6s linear infinite, glowPulse 3s ease-in-out infinite;
+    box-shadow: 0 0 20px rgba(255, 0, 204, 0.6);
+    transition: all 0.5s ease;
+}
+
+@keyframes borderMove {
+    0% {
+        box-shadow: 0 0 20px #b4acac, 0 0 30px #aca1a1
+    }
+
+    50% {
+
+        box-shadow: 0 0 20px #d4d1d1cc, 0 0 40px #918f8f9a
+    }
+
+    100% {
+        box-shadow: 0 0 20px #b4acac, 0 0 30px #aca1a1
+    }
+}
+
+.container:hover {
+    transform: scale(1.1);
+}
+
+.h1 {
+    font-size: 45px;
+    font-family: sans-serif;
+    font-weight: bolder;
+    letter-spacing: 5px;
+    text-transform: uppercase;
+    color: white;
+    animation: textColor 12s ease infinite;
+}
+
+@keyframes textColor {
+    0% {
+        color: #ffffff;
+    }
+
+    50% {
+        color: #f0dcc8;
+    }
+
+    100% {
+        color: #ffffff;
+    }
+}
+
+.input {
+    width: 100%;
+    max-width: 250px;
+    min-height: 34px;
+    font-size: 30px;
+    padding: 10px;
+    margin-top: 50px;
+    border-radius: 12px;
+    border: none;
+    margin-bottom: 25px;
+}
+
+.btn {
+    display: block;
+    margin: 0 auto;
+    font-size: 20px;
+    padding: 7px;
+    border-radius: 10px;
+    border: none;
+    color: #3c4643;
+}
+
+.output {
+    margin: 0 auto;
+    text-align: left;
+    font-size: 22px;
+    animation: textColor 12s ease infinite;
+}
+
+@keyframes textColor {
+    0% {
+        color: #ffffff;
+    }
+
+    50% {
+        color: #f0dcc8;
+    }
+
+    100% {
+        color: #ffffff;
+    }
+}
+
+@media (max-width:1024px) {
+    .container {
+        max-width: 600px;
+        min-height: 300px;
+    }
+    .h1{
+        font-size: 35px;
+    }
+      .input{
+        max-width: 170px;
+    }
+      .btn{
+      font-size: 18px;
+    }
+    .output{
+        font-size: 17px;
+    }
+}
+@media (max-width:768px) {
+    .container {
+        max-width: 500px;
+        min-height: 280px;
+    }
+    .h1{
+        font-size: 25px;
+    }
+    .input{
+        max-width: 170px;
+    }
+      .btn{
+      font-size: 18px;
+    }
+    .output{
+        font-size: 18px;
+    }
+}
+@media (max-width:480px) {
+    .container {
+        max-width: 330px;
+        min-height: 350px;
+    }
+    .h1{
+        font-size: 21px;
+        letter-spacing: 0;
+    }
+    .input{
+        max-width: 150px;
+        min-height: 20px;
+        font-size: 18px;
+    }
+      .btn{
+      font-size: 15px;
+    }
+    .output{
+        font-size: 18px;
+    }
+}
+@media (max-width:400px) {
+    .container {
+        max-width: 300px;
+        min-height: 350px;
+    }
+    .h1{
+        font-size: 19px;
+        letter-spacing: 0;
+    }
+    .input{
+        max-width: 150px;
+        min-height: 20px;
+        font-size: 18px;
+    }
+      .btn{
+      font-size: 15px;
+    }
+    .output{
+        font-size: 18px;
+    }
+}
