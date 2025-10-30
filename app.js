@@ -4,7 +4,7 @@ function smartAtm() {
     let output = document.getElementById("output")
     output.innerHTML = "";
 
-    let denominations = [10000, 5000, 1000, 500, 100, 50, 20, 10];
+    let denominations = [5000, 1000, 500, 100, 50, 20, 10];
     let notesCounter = {};
     let totalCounter = 0;
 
